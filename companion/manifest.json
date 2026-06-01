@@ -1,0 +1,26 @@
+{
+  "id": "xilica-neutrino",
+  "name": "Xilica Neutrino DSP",
+  "shortname": "xilica-neutrino",
+  "description": "Control Xilica Neutrino DSP processors (A1616-N, A1616-ND) via the Xilica TCP API.",
+  "manufacturer": "Xilica",
+  "products": ["Neutrino A1616-N", "Neutrino A1616-ND", "Neutrino A88-N", "Neutrino A88-ND"],
+  "keywords": ["audio", "dsp", "fader", "volume", "gain", "neutrino", "xilica", "dante"],
+  "version": "1.0.0",
+  "license": "MIT",
+  "bugs": "https://github.com/bitfocus/companion-module-xilica-neutrino/issues",
+  "repository": "git+https://github.com/bitfocus/companion-module-xilica-neutrino.git",
+  "maintainers": [
+    {
+      "name": "Your Name",
+      "email": "your@email.com"
+    }
+  ],
+  "legacyIds": [],
+  "runtime": {
+    "type": "node18",
+    "api": "nodejs-ipc",
+    "apiVersion": "1.12.1",
+    "entrypoint": "../main.js"
+  }
+}
